@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: docs
+
+
+website:
+  title: "Yuyao Zhou"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: hobbies.qmd
+        text: Hobbies
+
+format:
+  html:
+    theme: vapor
+    css: styles.css
+    toc: true
+
+
+

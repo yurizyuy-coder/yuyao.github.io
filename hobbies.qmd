@@ -1,0 +1,17 @@
+---
+title: "Hobbies"
+---
+
+## Climbing
+
+I enjoy climbing because it challenges me both physically and mentally. I love the sense of accomplishment when I complete a challenging route.
+
+![Climbing](climbing.jpeg){width=60% fig-align="center"}
+
+## Snowboarding
+
+Living in Colorado gives me a great opportunity to enjoy snowboarding. I love exploring the mountains and spending time outdoors during the winter.
+
+## Content Creation
+
+I enjoy creating digital content, including short videos and posts. Content creation allows me to express my creativity, connect with different people, and develop my communication skills.

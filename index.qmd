@@ -1,0 +1,27 @@
+---
+title: "Yuyao Zhou"
+about:
+  template: broadside
+  image: profile.jpeg
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:yurizyuy@gmail.com
+    - icon: linkedin
+      text: Linkedin
+      href: https://www.linkedin.com/in/yuyao-zhou-82a437354/
+---
+
+Welcome to my personal website!
+
+## Skills
+
+- Data Analysis
+- Strategic Communication
+- Business Analytics
+
+## Education
+
+- University of Colorado Denver & China Agricultural University
+- Bachelor's in Communication and Mathematics
+- Minor in Data Science
