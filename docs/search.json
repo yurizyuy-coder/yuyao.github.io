@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Yuyao Zhou",
+    "section": "",
+    "text": "Welcome to my personal website!"
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Yuyao Zhou",
+    "section": "Skills",
+    "text": "Skills\n\nData Analysis\nStrategic Communication\nBusiness Analytics"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Yuyao Zhou",
+    "section": "Education",
+    "text": "Education\n\nUniversity of Colorado Denver & China Agricultural University\nBachelor’s in Communication and Mathematics\nMinor in Data Science"
+  },
+  {
+    "objectID": "hobbies.html",
+    "href": "hobbies.html",
+    "title": "Hobbies",
+    "section": "",
+    "text": "I enjoy climbing because it challenges me both physically and mentally. I love the sense of accomplishment when I complete a challenging route.\n\n\n\nClimbing"
+  },
+  {
+    "objectID": "hobbies.html#climbing",
+    "href": "hobbies.html#climbing",
+    "title": "Hobbies",
+    "section": "",
+    "text": "I enjoy climbing because it challenges me both physically and mentally. I love the sense of accomplishment when I complete a challenging route.\n\n\n\nClimbing"
+  },
+  {
+    "objectID": "hobbies.html#snowboarding",
+    "href": "hobbies.html#snowboarding",
+    "title": "Hobbies",
+    "section": "Snowboarding",
+    "text": "Snowboarding\nLiving in Colorado gives me a great opportunity to enjoy snowboarding. I love exploring the mountains and spending time outdoors during the winter."
+  },
+  {
+    "objectID": "hobbies.html#content-creation",
+    "href": "hobbies.html#content-creation",
+    "title": "Hobbies",
+    "section": "Content Creation",
+    "text": "Content Creation\nI enjoy creating digital content, including short videos and posts. Content creation allows me to express my creativity, connect with different people, and develop my communication skills."
+  }
+]
